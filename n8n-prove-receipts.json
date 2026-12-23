@@ -1,0 +1,119 @@
+{
+  "schema": "n8n-prove-receipt/v1",
+  "generated_at": "2026-12-23T08:26:08.986Z",
+  "oracle": "Docker n8nio/n8n import:workflow --separate then list:workflow (no credentials; no live third-party execution)",
+  "image": "n8nio/n8n:latest",
+  "n8n_version": "3.7.4",
+  "status": "PASS",
+  "template_count": 12,
+  "import_summary": "Importing 12 workflows...",
+  "imported_line": "Successfully imported 12 workflows.",
+  "imported_count": 12,
+  "listed_count": 12,
+  "missing_from_n8n": [],
+  "extra_in_n8n": [],
+  "templates": [
+    {
+      "file": "ai-text-request.json",
+      "name": "AI Text Request (HTTP Adapter)",
+      "nodes": 3,
+      "bytes": 2140,
+      "sha256": "cec4983ac4b80f432ffd6fb87c01f6504d951eeaf54bc80768c055f0b480f2fc",
+      "n8n_id": "kDxLScs3FwNS9MFr"
+    },
+    {
+      "file": "appointment-reminder.json",
+      "name": "Appointment Reminder (Schedule + Wait)",
+      "nodes": 5,
+      "bytes": 3293,
+      "sha256": "f96af382932eeb6367a22c6096a5f08d1bf96ae2383985be1f0ab69dd8638bc8",
+      "n8n_id": "agXytXssAyTYzKgf"
+    },
+    {
+      "file": "contact-form-topic-router.json",
+      "name": "Contact Form Topic Router",
+      "nodes": 4,
+      "bytes": 2795,
+      "sha256": "cac4826fe441831c1b9c8bbd43dd533b3153fdb8e9c172acf3210af279a3139b",
+      "n8n_id": "OD4ZGVVC6n2v7OMl"
+    },
+    {
+      "file": "error-alert-catcher.json",
+      "name": "Error Alert Catcher",
+      "nodes": 3,
+      "bytes": 2513,
+      "sha256": "1d630abe06d6c79ed7abc2725664c28036605542f34e5e961e993eba301d2990",
+      "n8n_id": "GYJtvUF6nb8BmBbB"
+    },
+    {
+      "file": "invoice-pdf-upload.json",
+      "name": "Invoice PDF Archive Upload (HTTP)",
+      "nodes": 3,
+      "bytes": 1991,
+      "sha256": "1e13c370eedb49f25de531de9f6c0515e965d4487aa171252fb5ab8d923370eb",
+      "n8n_id": "V13p12PHA3SrIukh"
+    },
+    {
+      "file": "lead-capture-to-google-sheets.json",
+      "name": "Lead Capture to Google Sheets",
+      "nodes": 3,
+      "bytes": 3046,
+      "sha256": "dad06562e78bf1127db75d5f4bf2dd9c7764d42853810ed35920438f397afc88",
+      "n8n_id": "ZwH1no1Hy06bXdEP"
+    },
+    {
+      "file": "low-stock-alert.json",
+      "name": "Low Stock Alert",
+      "nodes": 4,
+      "bytes": 2789,
+      "sha256": "0c41e497f5453b161d0a270b43f65b9cc4e62ef270e77de062eabf22532acb13",
+      "n8n_id": "VWIqyyLKWkh28FLH"
+    },
+    {
+      "file": "rss-to-digest-email.json",
+      "name": "RSS to Daily Digest Email",
+      "nodes": 4,
+      "bytes": 2298,
+      "sha256": "7e35f8641d24468927e20b4385a25c1c967cb7776fb7c15d97eb5e759ced0961",
+      "n8n_id": "onJLkXY2CtuHXfbd"
+    },
+    {
+      "file": "saved-posts-digest.json",
+      "name": "Saved Posts Daily Digest",
+      "nodes": 4,
+      "bytes": 2782,
+      "sha256": "629a0b83e54e6c949a3206fafabf702320f21cd32d75d4be31a25ed59db50008",
+      "n8n_id": "3m4pxTdIBKWXIdKc"
+    },
+    {
+      "file": "stripe-payment-to-slack.json",
+      "name": "Stripe Payment to Slack",
+      "nodes": 4,
+      "bytes": 3589,
+      "sha256": "7478c768e618ba016ff7a0f6600760097d49654f0be087f4704d156d6d601859",
+      "n8n_id": "HQsXjYtLKaPE0mW7"
+    },
+    {
+      "file": "webhook-slack-notifier.json",
+      "name": "Webhook to Slack Notifier",
+      "nodes": 3,
+      "bytes": 2291,
+      "sha256": "3062a3701a5f0df0933448a6c046657eb749c38dfe361f4e7d6e4d8af2cd3b1b",
+      "n8n_id": "elueP2qnfBJW73Tm"
+    },
+    {
+      "file": "webhook-to-notion-row.json",
+      "name": "Webhook to Notion Row",
+      "nodes": 3,
+      "bytes": 2375,
+      "sha256": "e1dec172fbcbc4a25be1955e81d59220217737c475f7b6c5ecce0980727559e1",
+      "n8n_id": "SF2ES875xg3669Ua"
+    }
+  ],
+  "attestation_sha256": "f66247bc762ebecd16596830035d3b0c643a00821df46e3a1a499e4447f6b2bf",
+  "limits": [
+    "Proves import into a real n8n database; does not execute nodes or call third-party APIs.",
+    "No credentials supplied; templates contain REPLACE_* placeholders by design.",
+    "n8nio/n8n:latest is floating; n8n_version is recorded in this receipt."
+  ]
+}

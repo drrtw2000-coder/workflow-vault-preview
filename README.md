@@ -12,3 +12,5 @@ This repository hosts the static public preview page for **Workflow Vault: 12 n8
 - **Honest limits:** all n8n templates are structurally validated JSON, **not executed against a live n8n instance — test after import**. Make recipes are written instructions, **not importable `.blueprint` files**. No credentials, API keys or real webhook IDs are included.
 - **Paid pack boundary:** the paid ZIP is not included in this repository and is not downloadable from this preview page.
 - No reviews, buyer counts or income claims are shown. Not affiliated with or endorsed by n8n or Make.
+
+- **Live import proof:** `n8n-prove-receipts.json` records real Docker `n8nio/n8n` 3.7.4 import/list: 12/12 templates imported and listed; attestation `f66247bc762ebecd16596830035d3b0c643a00821df46e3a1a499e4447f6b2bf`. Importability only — nodes were not executed end-to-end against third-party services and no credentials are included.
