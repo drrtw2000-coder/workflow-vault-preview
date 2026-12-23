@@ -1,0 +1,22 @@
+# Workflow Vault - Seed Tools public preview
+
+> Workflow Vault is a $25 one-time digital pack of 12 n8n workflow templates and 4 Make recipes for ops automation, sold by Seed Tools with instant ZIP delivery via Polar File Download.
+
+Canonical preview: https://drrtw2000-coder.github.io/workflow-vault-preview/
+Storefront: https://drrtw2000-coder.github.io/nonpagebench-store/
+Support (public issue tracker): https://github.com/drrtw2000-coder/nonpagebench-store/issues
+
+## What's included (USD, one-time)
+- Price: $25 USD one-time via the live Polar checkout link on the preview page.
+- 12 n8n workflow template JSON files and 4 Make recipes written as Markdown instructions (not importable blueprints), plus TEMPLATES.md, README.md and LICENSE in a 19-file ZIP of 79,761 bytes.
+- Workflow Vault Commercial License v1.0: internal use and client projects allowed; no resale or redistribution of the template pack.
+
+## Delivery and free proof
+- Instant delivery: after checkout, the 79,761-byte ZIP is available as a Polar File Download benefit on the order confirmation / customer portal.
+- Import proof: Docker n8n 3.7.4 imported and listed 12/12 templates. Free receipt: https://drrtw2000-coder.github.io/workflow-vault-preview/n8n-prove-receipts.json
+- Honest limits: importability only; templates were not executed against live third-party services, you supply credentials and accounts, and Make recipes are written guides. No credentials, API keys or real webhook IDs are included.
+
+## Support, refunds and claims
+- Support: reply to your Polar receipt or open an issue at the storefront issue tracker with your order ID.
+- Refund policy has not been published yet (owner decision).
+- No customers, reviews, ratings, income claims or buyer counts exist or are shown. Not affiliated with or endorsed by n8n or Make.

@@ -2,8 +2,18 @@
 
 This repository hosts the static public preview page for **Workflow Vault: 12 n8n workflow templates + 4 Make recipes for ops automation**.
 
-- `index.html` — full catalogue of the 12 n8n templates and 4 Make recipes, three short JSON excerpts, pack contents, license status and honest limits.
+Canonical live URL: https://drrtw2000-coder.github.io/workflow-vault-preview/
+
+## Files
+
+- `index.html` — full catalogue of the 12 n8n templates and 4 Make recipes, three short JSON excerpts, pack contents, license status and honest limits. Carries canonical/Open Graph/Twitter metadata and one inert `application/ld+json` Product + Offer block.
 - `style.css` — all styling. System fonts only; no scripts, images, web fonts or external requests.
+- `n8n-prove-receipts.json` — live Docker `n8nio/n8n` 3.7.4 import/list receipt: 12/12 templates imported and listed; attestation `f66247bc762ebecd16596830035d3b0c643a00821df46e3a1a499e4447f6b2bf`.
+- `robots.txt` — allows crawlers and points to the canonical sitemap.
+- `sitemap.xml` — lists only the canonical live preview URL.
+- `llms.txt` — plain-text summary of price, contents, instant Polar File Download delivery, free import receipt, support, refund status and honest limits. No checkout links or private offers.
+- `verify.mjs` — offline self-check (`node verify.mjs`): metadata, JSON-LD, files, links and public-safety scans (no local paths, private offers, non-example emails, or invisible characters).
+- `.nojekyll` — serve files as-is on GitHub Pages.
 
 ## Status
 
