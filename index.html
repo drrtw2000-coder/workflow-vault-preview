@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workflow Vault — Preview (12 n8n templates + 4 Make recipes)</title>
+  <meta name="description" content="Buyer preview for Workflow Vault: 12 n8n workflow templates and 4 Make recipes for ops automation. Preview only — checkout link pending owner setup.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span>Workflow Vault</span>
+      <span class="topbar-status">Preview specimen · not listed for sale yet</span>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap masthead-grid">
+      <div class="masthead-copy">
+        <p class="eyebrow">Starter kit preview · ops &amp; agency automation</p>
+        <h1>Workflow<br>Vault</h1>
+        <p class="lede">12 n8n workflow templates and 4 Make recipes for the jobs that repeat: webhook alerts, lead capture, form routing, RSS digests, payment alerts, reminders, error alerts and a few honest adapters.</p>
+        <p class="price-line">
+          <span class="price">$25</span>
+          <span class="price-note">USD · one-time payment<br>checkout link pending owner setup</span>
+        </p>
+        <p class="hero-preview-note">Preview — full importable JSON/ZIP is in the paid pack ($25 one-time; checkout link pending owner setup).</p>
+      </div>
+
+      <aside class="ledger" aria-label="Pack contents at a glance">
+        <p class="ledger-title">Specimen ledger</p>
+        <dl>
+          <div><dt>n8n templates</dt><dd>12 <span>JSON files</span></dd></div>
+          <div><dt>Make recipes</dt><dd>4 <span>Markdown steps</span></dd></div>
+          <div><dt>Template index</dt><dd>1 <span>TEMPLATES.md</span></dd></div>
+          <div><dt>Import &amp; test guide</dt><dd>1 <span>README.md</span></dd></div>
+          <div><dt>Price</dt><dd>$25 <span>USD one-time</span></dd></div>
+          <div><dt>Validation</dt><dd>Structural <span>not run live</span></dd></div>
+          <div class="ledger-warn"><dt>Checkout</dt><dd>Pending <span>owner setup</span></dd></div>
+        </dl>
+        <p class="ledger-foot">No credentials, API keys or real webhook IDs are included in the pack.</p>
+      </aside>
+    </div>
+  </header>
+
+  <div class="preview-banner" role="note">
+    <div class="wrap preview-banner-inner">
+      <span class="stamp" aria-hidden="true">Preview</span>
+      <p><strong>Preview —</strong> full importable JSON/ZIP is in the paid pack ($25 one-time; checkout link pending owner setup). This page shows the catalogue, requirements and three short JSON excerpts only. There is no checkout button here yet.</p>
+    </div>
+  </div>
+
+  <nav class="toc" aria-label="On this page">
+    <div class="wrap toc-inner">
+      <a href="#pack">What you get</a>
+      <a href="#n8n">n8n templates <span>12</span></a>
+      <a href="#samples">Sample JSON <span>3</span></a>
+      <a href="#make">Make recipes <span>4</span></a>
+      <a href="#limits">Honest limits</a>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <section id="pack" class="section">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2>What you get — and what you don't</h2>
+            <p class="sec-sub">Everything in the pack is listed below. If something is missing or unverified, it says so on this page.</p>
+          </div>
+        </header>
+
+        <div class="columns">
+          <article class="panel">
+            <h3 class="panel-title"><span class="mark mark-yes" aria-hidden="true">+</span> What you get</h3>
+            <p class="panel-lead">The paid pack is one ZIP download containing:</p>
+            <ul class="tick-list">
+              <li><strong>12 n8n workflow templates</strong> — .json files in <code>templates/n8n/</code>, imported via n8n's <em>Workflows → Import from File</em>. Generic node names, <code>REPLACE_*</code> markers, no embedded credentials.</li>
+              <li><strong>4 Make recipes</strong> — written .md files in <code>templates/make/recipes/</code> covering trigger, modules, field mapping, filters, error handling, test plan and limits.</li>
+              <li><strong><code>docs/TEMPLATES.md</code></strong> — full index with one row per template: trigger, credentials needed, three setup steps, two test steps, known limits.</li>
+              <li><strong><code>README.md</code></strong> — import walkthrough, post-import test instructions and placeholder reference.</li>
+              <li><strong><code>LICENSE</code></strong> — Workflow Vault Commercial License v1.0. See license status.</li>
+            </ul>
+            <p class="panel-note">This preview shows the full catalogue below, plus 3 short excerpts. The paid ZIP is not hosted or downloadable on this preview page; the validator, packager, tests and owner listing files are source-repo only and are not in the customer ZIP.</p>
+          </article>
+
+          <article class="panel">
+            <h3 class="panel-title"><span class="mark mark-no" aria-hidden="true">−</span> What's not included</h3>
+            <p class="panel-lead">Deliberately absent, so there are no surprises after purchase:</p>
+            <ul class="cross-list">
+              <li><strong>No credentials or accounts</strong> — no API keys, OAuth apps, SMTP logins, webhook IDs, Slack channel IDs, spreadsheet IDs, Notion database IDs or real email addresses. <code>REPLACE_*</code> and example.com addresses are intentional placeholders.</li>
+              <li><strong>No Make <code>.blueprint</code> files</strong> — the four Make items are written recipes you assemble manually in Make's editor.</li>
+              <li><strong>No live testing on your instance</strong> — nothing was executed against a live n8n or Make account; you test after import.</li>
+              <li><strong>No support or SLA</strong> — no setup calls, no custom builds, no support contract, no update subscription. One-time purchase, as-is files.</li>
+              <li><strong>No third-party plans</strong> — n8n, Make, Slack, Google, Stripe, Notion, SMTP and AI provider costs are yours.</li>
+              <li><strong>No reviews, buyer counts or results</strong> — none exist yet, so none are shown here or in the pack.</li>
+            </ul>
+          </article>
+
+          <article class="panel panel--license">
+            <h3 class="panel-title"><span class="mark mark-yes" aria-hidden="true">✓</span> License status: applied</h3>
+            <p class="panel-lead">Workflow Vault Commercial License v1.0.</p>
+            <ul class="flag-list">
+              <li>The shipped <code>LICENSE</code> file contains the <strong>Workflow Vault Commercial License v1.0</strong> (copyright &copy; 2026 drrtw2000-coder).</li>
+              <li>Internal business use and client projects you build and deliver are allowed. You may not resell, sublicense, redistribute or republish the template pack or a substantially similar bundle.</li>
+              <li>The product is provided as-is; you supply your own credentials and test each workflow before using it with a client.</li>
+            </ul>
+            <p class="panel-note">This preview page does not take payment and does not by itself grant a license — the license accompanies the purchased pack.</p>
+          </article>
+        </div>
+
+        <div class="method">
+          <div class="method-head">
+            <p class="eyebrow eyebrow-light">How the n8n files were checked</p>
+            <h3>Structurally validated. Not executed live.</h3>
+          </div>
+          <ul class="method-list">
+            <li>Every n8n file parses as JSON and has the required export keys (<code>name</code>, <code>nodes</code>, <code>connections</code>, <code>settings</code>, <code>active: false</code>).</li>
+            <li>At least 3 nodes per template, unique node names and ids, and every connection points to a real node.</li>
+            <li>No secret-like strings; every template has a matching entry in <code>docs/TEMPLATES.md</code>.</li>
+            <li>Each Make recipe has the sections Trigger, Modules, Field mapping, Filters, Error handling, Test plan, Limits.</li>
+            <li>An offline zero-dependency validator does this in the source repo. It checks shape and wiring — <strong>not runtime behaviour or third-party API responses</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="n8n" class="section">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2>n8n templates <span class="count">12</span></h2>
+            <p class="sec-sub">Importable workflow JSON for <em>Workflows → Import from File</em>. Credential objects are omitted on purpose — attach your own after import. Every webhook path is <code>REPLACE_WEBHOOK_PATH</code>.</p>
+          </div>
+        </header>
+
+        <div class="catalog">
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">01</span><code class="entry-file">templates/n8n/webhook-slack-notifier.json</code></div>
+            <h3>Webhook to Slack Notifier</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Webhook (POST)</p>
+            <p class="does">Formats an incoming JSON webhook into a short alert and posts it to a Slack channel.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Slack OAuth2 or access token, plus a target channel ID; your own webhook path.</dd></div>
+              <div><dt>Setup</dt><dd>Replace <code>REPLACE_WEBHOOK_PATH</code> and <code>REPLACE_SLACK_CHANNEL_ID</code>, attach Slack, test with the test URL, activate last.</dd></div>
+              <div><dt>Watch out</dt><dd>No signature or auth check on the webhook. Slack node fields may need re-selecting in your n8n version.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">02</span><code class="entry-file">templates/n8n/lead-capture-to-google-sheets.json</code></div>
+            <h3>Lead Capture to Google Sheets</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Webhook (POST)</p>
+            <p class="does">Normalises webhook lead fields (name, email, company, source, timestamp) and appends one row to Google Sheets.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Google Sheets OAuth2 credential, spreadsheet ID, a <code>Leads</code> tab with matching headers.</dd></div>
+              <div><dt>Setup</dt><dd>Replace <code>REPLACE_GOOGLE_SHEET_ID</code>, confirm the five-column mapping, POST a sample lead to the test URL.</dd></div>
+              <div><dt>Watch out</dt><dd>No email validation or deduplication. Re-map columns if your sheet headers differ.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">03</span><code class="entry-file">templates/n8n/contact-form-topic-router.json</code></div>
+            <h3>Contact Form Topic Router</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Webhook (POST)</p>
+            <p class="does">Routes contact-form webhooks to a sales or support inbox based on the <code>topic</code> field.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>SMTP emailSend credential and from/sales/support addresses (replace the <code>@example.com</code> placeholders).</dd></div>
+              <div><dt>Setup</dt><dd>Replace <code>REPLACE_FROM_EMAIL</code>, <code>REPLACE_SALES_EMAIL</code>, <code>REPLACE_SUPPORT_EMAIL</code>; adjust the <code>sales</code> keyword if your form uses other topics.</dd></div>
+              <div><dt>Watch out</dt><dd>Only an exact lower-cased <code>sales</code> match goes to sales; everything else goes to support. Plain-text emails only.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">04</span><code class="entry-file">templates/n8n/rss-to-digest-email.json</code></div>
+            <h3>RSS to Daily Digest Email</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Schedule (every 24 hours)</p>
+            <p class="does">Reads an RSS feed daily and emails the latest up to 10 items as a plain-text digest.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>SMTP emailSend credential; a real feed URL; from and digest recipient addresses.</dd></div>
+              <div><dt>Setup</dt><dd>Replace the placeholder feed URL and email placeholders, attach SMTP, adjust the interval if needed, run once manually.</dd></div>
+              <div><dt>Watch out</dt><dd>No deduplication across runs and no HTML template. The feed must be reachable.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">05</span><code class="entry-file">templates/n8n/stripe-payment-to-slack.json</code></div>
+            <h3>Stripe Payment to Slack</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Webhook (POST)</p>
+            <p class="does">Filters Stripe <code>checkout.session.completed</code> webhooks and posts payment id, amount and currency to Slack.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Slack credential + channel ID; a Stripe webhook endpoint pointed at the n8n webhook URL.</dd></div>
+              <div><dt>Setup</dt><dd>Replace <code>REPLACE_WEBHOOK_PATH</code> and <code>REPLACE_SLACK_CHANNEL_ID</code>, register the endpoint in Stripe, send a Stripe test event.</dd></div>
+              <div><dt>Watch out</dt><dd>Does <strong>not</strong> verify Stripe signatures. Assumes the event payload shape; amounts are divided by 100 (two-decimal currencies only).</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">06</span><code class="entry-file">templates/n8n/appointment-reminder.json</code></div>
+            <h3>Appointment Reminder (Schedule + Wait)</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Schedule (every 24 hours)</p>
+            <p class="does">Reads appointments from Google Sheets, selects rows whose ISO <code>start_time</code> falls in the next 24 hours, waits 15 minutes, then emails a reminder.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Google Sheets OAuth2 + SMTP credentials; an <code>Appointments</code> tab with <code>email</code>, <code>name</code>, <code>start_time</code>.</dd></div>
+              <div><dt>Setup</dt><dd>Replace <code>REPLACE_GOOGLE_SHEET_ID</code> and <code>REPLACE_FROM_EMAIL</code>; add a test row starting 1–12 hours ahead and run manually.</dd></div>
+              <div><dt>Watch out</dt><dd>Wait adds a 15-minute delay per item. Date parsing relies on <code>Date.parse</code> and UTC ISO strings. No calendar invites.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">07</span><code class="entry-file">templates/n8n/error-alert-catcher.json</code></div>
+            <h3>Error Alert Catcher</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Error Trigger</p>
+            <p class="does">Receives n8n error-workflow data and posts workflow, execution, node and error message to Slack.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Slack credential + target channel ID.</dd></div>
+              <div><dt>Setup</dt><dd>Attach Slack, then set each workflow you want monitored to use this workflow as its Error Workflow. Trigger a deliberate failure to test.</dd></div>
+              <div><dt>Watch out</dt><dd>Only fires when selected as another workflow's Error Workflow. Payload field names can vary across n8n versions.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">08</span><code class="entry-file">templates/n8n/ai-text-request.json</code></div>
+            <h3>AI Text Request (HTTP adapter)</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Webhook (POST)</p>
+            <p class="does">Accepts a prompt, POSTs an OpenAI-style chat body to a placeholder endpoint using HTTP Header Auth, and shapes the reply.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>HTTP Header Auth credential with your AI provider's API key; a real endpoint URL and model name.</dd></div>
+              <div><dt>Setup</dt><dd>Replace the placeholder endpoint and <code>REPLACE_MODEL_NAME</code>, attach the credential, POST <code>{"prompt":"Say hello in one sentence"}</code>.</dd></div>
+              <div><dt>Watch out</dt><dd>Endpoint and model are placeholders. Assumes a chat-completions response shape (<code>choices[0].message.content</code>). No streaming, retries or cost limits.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">09</span><code class="entry-file">templates/n8n/invoice-pdf-upload.json</code></div>
+            <h3>Invoice PDF Archive Upload (HTTP adapter)</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Webhook (POST)</p>
+            <p class="does">Receives <code>invoice_id</code>, downloads a PDF from a placeholder file endpoint, then calls a placeholder storage endpoint.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>HTTP Header Auth credentials for a source file API and a storage API; real download and upload URLs.</dd></div>
+              <div><dt>Setup</dt><dd>Replace the download/upload placeholders and <code>REPLACE_FOLDER_ID</code>; replace the archive step with your storage provider's real upload or a Drive/Dropbox node.</dd></div>
+              <div><dt>Watch out</dt><dd>Archive Invoice sends JSON metadata only, not the PDF binary. It is an adapter placeholder, not a working Drive/Dropbox upload.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">10</span><code class="entry-file">templates/n8n/webhook-to-notion-row.json</code></div>
+            <h3>Webhook to Notion Row</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Webhook (POST)</p>
+            <p class="does">Takes a webhook payload and creates a Notion database page with title, status, source URL and notes.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Notion API token or OAuth credential, database ID, and a database with matching properties.</dd></div>
+              <div><dt>Setup</dt><dd>Replace <code>REPLACE_NOTION_DATABASE_ID</code>; finish mapping status / source_url / notes in the Notion node's Properties panel (only title is pre-filled).</dd></div>
+              <div><dt>Watch out</dt><dd>Property mapping must be completed after import, or the page will miss fields. Database schema must have matching columns.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">11</span><code class="entry-file">templates/n8n/low-stock-alert.json</code></div>
+            <h3>Low Stock Alert</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Schedule (every 24 hours)</p>
+            <p class="does">Reads inventory rows daily, filters rows where <code>quantity</code> is 5 or less, and posts each low-stock item to Slack.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Google Sheets OAuth2 + Slack credentials and channel ID; an <code>Inventory</code> tab with <code>sku</code> and <code>quantity</code> columns.</dd></div>
+              <div><dt>Setup</dt><dd>Replace <code>REPLACE_GOOGLE_SHEET_ID</code> and <code>REPLACE_SLACK_CHANNEL_ID</code>, test with one quantity 2 row and one quantity 50 row.</dd></div>
+              <div><dt>Watch out</dt><dd>Non-numeric quantities become NaN and are skipped. Fixed threshold (edit the filter to change); one Slack message per low item.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry">
+            <div class="entry-top"><span class="entry-no">12</span><code class="entry-file">templates/n8n/saved-posts-digest.json</code></div>
+            <h3>Saved Posts Daily Digest</h3>
+            <p class="trigger"><span class="tag">Trigger</span>Schedule (daily)</p>
+            <p class="does">Fetches saved posts from a placeholder API daily, groups them by tag in a Code node, and emails one plain-text digest.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>HTTP Header Auth credential for your saved-posts API key; SMTP emailSend credential; real endpoint and digest recipient.</dd></div>
+              <div><dt>Setup</dt><dd>Replace the placeholder API URL and <code>REPLACE_DIGEST_EMAIL</code>; confirm your response has a <code>posts</code> array with <code>tag</code>, <code>title</code>, <code>url</code>.</dd></div>
+              <div><dt>Watch out</dt><dd>Endpoint and response shape are assumed. Must be adapted to your source; run with an empty response to check readability.</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="samples" class="section section--band">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2>Sample JSON <span class="count">3 excerpts</span></h2>
+            <p class="sec-sub">Short excerpts from three of the twelve n8n files, shown as-is except for elided keys. They are here so you can judge the style and placeholders before buying — the full importable files are in the paid pack, not on this page.</p>
+          </div>
+        </header>
+
+        <div class="snippets">
+          <figure class="snippet">
+            <figcaption>
+              <span class="snippet-no">Excerpt 1</span>
+              <strong>Webhook to Slack Notifier</strong>
+              <code>templates/n8n/webhook-slack-notifier.json</code>
+              <span class="snippet-note">2 of 3 nodes; ids, positions and some keys elided. Shows the webhook trigger and alert formatting.</span>
+            </figcaption>
+<pre><code>{
+  <span class="k">"name"</span>: <span class="s">"Webhook to Slack Notifier"</span>,
+  <span class="k">"nodes"</span>: [
+    {
+      <span class="k">"name"</span>: <span class="s">"Webhook"</span>,
+      <span class="k">"type"</span>: <span class="s">"n8n-nodes-base.webhook"</span>,
+      <span class="k">"parameters"</span>: {
+        <span class="k">"httpMethod"</span>: <span class="s">"POST"</span>,
+        <span class="k">"path"</span>: <span class="s">"REPLACE_WEBHOOK_PATH"</span>,
+        <span class="k">"responseMode"</span>: <span class="s">"onReceived"</span>
+      }
+    },
+    {
+      <span class="k">"name"</span>: <span class="s">"Format Alert"</span>,
+      <span class="k">"type"</span>: <span class="s">"n8n-nodes-base.set"</span>,
+      <span class="k">"parameters"</span>: {
+        <span class="k">"assignments"</span>: {
+          <span class="k">"assignments"</span>: [
+            {
+              <span class="k">"name"</span>: <span class="s">"alert_title"</span>,
+              <span class="k">"value"</span>: <span class="s">"={{ $json.body.title || 'New webhook event' }}"</span>
+            }
+          ]
+        }
+      }
+    }
+  ]
+}</code></pre>
+          </figure>
+
+          <figure class="snippet">
+            <figcaption>
+              <span class="snippet-no">Excerpt 2</span>
+              <strong>Lead Capture to Google Sheets</strong>
+              <code>templates/n8n/lead-capture-to-google-sheets.json</code>
+              <span class="snippet-note">The Append Lead Row node. Shows the sheet ID placeholder and the five-column mapping.</span>
+            </figcaption>
+<pre><code>{
+  <span class="k">"name"</span>: <span class="s">"Append Lead Row"</span>,
+  <span class="k">"type"</span>: <span class="s">"n8n-nodes-base.googleSheets"</span>,
+  <span class="k">"typeVersion"</span>: <span class="n">4</span>,
+  <span class="k">"parameters"</span>: {
+    <span class="k">"operation"</span>: <span class="s">"append"</span>,
+    <span class="k">"documentId"</span>: {
+      <span class="k">"value"</span>: <span class="s">"REPLACE_GOOGLE_SHEET_ID"</span>,
+      <span class="k">"mode"</span>: <span class="s">"id"</span>
+    },
+    <span class="k">"sheetName"</span>: {
+      <span class="k">"value"</span>: <span class="s">"Leads"</span>,
+      <span class="k">"mode"</span>: <span class="s">"name"</span>
+    },
+    <span class="k">"columns"</span>: {
+      <span class="k">"mappingMode"</span>: <span class="s">"defineBelow"</span>,
+      <span class="k">"value"</span>: {
+        <span class="k">"full_name"</span>: <span class="s">"={{ $json.full_name }}"</span>,
+        <span class="k">"email"</span>: <span class="s">"={{ $json.email }}"</span>,
+        <span class="k">"company"</span>: <span class="s">"={{ $json.company }}"</span>,
+        <span class="k">"source"</span>: <span class="s">"={{ $json.source }}"</span>,
+        <span class="k">"received_at"</span>: <span class="s">"={{ $json.received_at }}"</span>
+      }
+    }
+  }
+}</code></pre>
+          </figure>
+
+          <figure class="snippet">
+            <figcaption>
+              <span class="snippet-no">Excerpt 3</span>
+              <strong>Stripe Payment to Slack</strong>
+              <code>templates/n8n/stripe-payment-to-slack.json</code>
+              <span class="snippet-note">The Paid Event Filter node. Shows how the completed-payment event is matched before formatting and Slack.</span>
+            </figcaption>
+<pre><code>{
+  <span class="k">"name"</span>: <span class="s">"Paid Event Filter"</span>,
+  <span class="k">"type"</span>: <span class="s">"n8n-nodes-base.filter"</span>,
+  <span class="k">"typeVersion"</span>: <span class="n">2.2</span>,
+  <span class="k">"parameters"</span>: {
+    <span class="k">"conditions"</span>: {
+      <span class="k">"conditions"</span>: [
+        {
+          <span class="k">"id"</span>: <span class="s">"cond-event"</span>,
+          <span class="k">"leftValue"</span>: <span class="s">"={{ $json.body.type }}"</span>,
+          <span class="k">"rightValue"</span>: <span class="s">"checkout.session.completed"</span>,
+          <span class="k">"operator"</span>: {
+            <span class="k">"type"</span>: <span class="s">"string"</span>,
+            <span class="k">"operation"</span>: <span class="s">"equals"</span>
+          }
+        }
+      ],
+      <span class="k">"combinator"</span>: <span class="s">"and"</span>
+    }
+  }
+}</code></pre>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="make" class="section">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-no">04</span>
+          <div>
+            <h2>Make recipes <span class="count">4</span></h2>
+            <p class="sec-sub">Written step-by-step instructions in Markdown — <strong>not importable <code>.blueprint</code> files</strong>. Each recipe lists trigger, modules, field mappings, filters, error handling, a test plan and limits so you can assemble the scenario manually in Make's editor. Module names can differ by Make plan and version.</p>
+          </div>
+        </header>
+
+        <div class="catalog">
+          <article class="entry entry--recipe">
+            <div class="entry-top"><span class="entry-no">R1</span><code class="entry-file">templates/make/recipes/inbound-lead-to-sheets.md</code></div>
+            <h3>Inbound Lead to Google Sheets</h3>
+            <p class="trigger"><span class="tag tag--recipe">Recipe</span><span class="tag">Trigger</span>Webhooks — Custom webhook</p>
+            <p class="does">Webhook lead → Set variables → Google Sheets Add a Row (optional Slack alert).</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Make Webhook (built in); Google Sheets Google OAuth connection; optional Slack OAuth connection.</dd></div>
+              <div><dt>Setup</dt><dd>Build Webhook, Set variables and Google Sheets modules from the recipe; create the <code>Leads</code> headers; map the five fields per the recipe table.</dd></div>
+              <div><dt>Watch out</dt><dd>Written recipe only. Module names vary by Make version; a payload missing <code>company</code> should still complete with an empty cell.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry entry--recipe">
+            <div class="entry-top"><span class="entry-no">R2</span><code class="entry-file">templates/make/recipes/stripe-payment-to-slack.md</code></div>
+            <h3>Stripe Payment to Slack</h3>
+            <p class="trigger"><span class="tag tag--recipe">Recipe</span><span class="tag">Trigger</span>Webhooks — Custom webhook (Stripe endpoint)</p>
+            <p class="does">Stripe webhook → Set variables → Filter completed → Slack message (optional sheet log).</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Stripe webhook endpoint (no API key in the scenario) registered in Stripe; Slack OAuth connection.</dd></div>
+              <div><dt>Setup</dt><dd>Build Webhook, Set variables, Filter and Slack modules; register the Make webhook URL in Stripe for <code>checkout.session.completed</code>; map payment fields and channel.</dd></div>
+              <div><dt>Watch out</dt><dd>Written recipe only; does not verify Stripe signatures. Test an expired event to confirm the filter stops the run.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry entry--recipe">
+            <div class="entry-top"><span class="entry-no">R3</span><code class="entry-file">templates/make/recipes/contact-form-router.md</code></div>
+            <h3>Contact Form Router</h3>
+            <p class="trigger"><span class="tag tag--recipe">Recipe</span><span class="tag">Trigger</span>Webhooks — Custom webhook</p>
+            <p class="does">Form webhook → Set variables → Router → Email sales or Email support.</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Make Webhook (built in); Email mailbox/SMTP connection; real recipient addresses.</dd></div>
+              <div><dt>Setup</dt><dd>Build Webhook, Set variables, Router and Email modules; connect your mailbox and replace placeholder addresses; Route A filter <code>topic = sales</code> with support as fallback.</dd></div>
+              <div><dt>Watch out</dt><dd>Written recipe only; plain-text emails, no attachments or autoresponder. Test one <code>sales</code> and one <code>other</code> sample.</dd></div>
+            </dl>
+          </article>
+
+          <article class="entry entry--recipe">
+            <div class="entry-top"><span class="entry-no">R4</span><code class="entry-file">templates/make/recipes/rss-digest-email.md</code></div>
+            <h3>RSS to Digest Email</h3>
+            <p class="trigger"><span class="tag tag--recipe">Recipe</span><span class="tag">Trigger</span>Scheduler — Schedule (daily)</p>
+            <p class="does">Daily Scheduler → RSS feed items → Text aggregator → digest Email (optional Slack).</p>
+            <dl class="meta">
+              <div><dt>You supply</dt><dd>Email mailbox/SMTP connection; optional Slack OAuth connection; a real feed URL and recipient address.</dd></div>
+              <div><dt>Setup</dt><dd>Build Scheduler, RSS, Text aggregator and Email modules; replace the placeholder feed URL and recipient; verify the RSS <code>title</code> and <code>link</code> fields.</dd></div>
+              <div><dt>Watch out</dt><dd>Written recipe only; no deduplication or HTML formatting. Check the aggregator output has one line per item.</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="limits" class="section section--band">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-no">05</span>
+          <div>
+            <h2>Honest limits</h2>
+            <p class="sec-sub">Read this before deciding the pack is right for you. These limits also appear in the pack's README and template index.</p>
+          </div>
+        </header>
+
+        <ol class="limit-grid">
+          <li class="limit">
+            <span class="limit-no">L01</span>
+            <h3>Structurally validated, not executed live</h3>
+            <p>All 12 n8n files passed an offline structural check: valid JSON, required export keys, at least 3 nodes, unique names, valid connection sources and targets, no secret-like strings, docs coverage. None was run against a live n8n instance. The check does not prove runtime behaviour or third-party API responses.</p>
+          </li>
+          <li class="limit">
+            <span class="limit-no">L02</span>
+            <h3>Expect to adjust after import</h3>
+            <p>n8n node <code>typeVersion</code> values, parameter layouts, Stripe webhook payloads, Google Sheets/Notion fields and AI request/response shapes can change. Re-select fields, re-check mappings and test with your own data before relying on any workflow.</p>
+          </li>
+          <li class="limit">
+            <span class="limit-no">L03</span>
+            <h3>Make entries are recipes</h3>
+            <p>The 4 Make items are written Markdown instructions, not importable <code>.blueprint</code> files. You assemble each scenario manually, and Make module names can differ by plan and version.</p>
+          </li>
+          <li class="limit">
+            <span class="limit-no">L04</span>
+            <h3>Placeholder adapters</h3>
+            <p><code>invoice-pdf-upload</code> sends JSON metadata to a placeholder storage endpoint, not the PDF binary — it is not a working Drive/Dropbox upload. <code>ai-text-request</code> and <code>saved-posts-digest</code> point at placeholder API endpoints that you must replace. <code>webhook-to-notion-row</code> needs its Notion property mapping finished after import.</p>
+          </li>
+          <li class="limit">
+            <span class="limit-no">L05</span>
+            <h3>No webhook verification by default</h3>
+            <p>The Stripe and contact-form webhooks do not verify signatures. Add verification or use restricted, non-guessable webhook paths before exposing them publicly.</p>
+          </li>
+          <li class="limit">
+            <span class="limit-no">L06</span>
+            <h3>You supply credentials and accounts</h3>
+            <p>Nothing in the pack includes API keys, OAuth apps, SMTP credentials, channel IDs, spreadsheet IDs or database IDs. <code>REPLACE_*</code> markers and example.com addresses are deliberate.</p>
+          </li>
+          <li class="limit">
+            <span class="limit-no">L07</span>
+            <h3>No support or SLA</h3>
+            <p>One-time purchase, delivered as-is. There is no support contract, service level, setup call, custom build, live testing on your instance, or promise of future updates.</p>
+          </li>
+          <li class="limit">
+            <span class="limit-no">L08</span>
+            <h3>Commercial license, not open source</h3>
+            <p>The pack ships under the Workflow Vault Commercial License v1.0 (see <code>LICENSE</code> in the paid pack). Internal business use and client projects you build and deliver are allowed; resale, redistribution and republishing the template pack are not.</p>
+          </li>
+        </ol>
+
+        <p class="closing-note"><strong>In one line:</strong> these are documented starting points for your own n8n and Make builds — checked for structure, not run live, with credentials and final provider mapping left to you. If you need a tested, supported, plug-and-play system, this pack is not that.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-title">Workflow Vault — preview</p>
+        <p>Preview only. No checkout URL exists yet; the full importable pack is not sold from this page, and nothing here takes payment.</p>
+      </div>
+      <div class="footer-fine">
+        <p>Not affiliated with or endorsed by n8n or Make. n8n and Make are independent products.</p>
+        <p>No reviews, buyer counts or income claims appear here because none exist yet.</p>
+        <p>License: Workflow Vault Commercial License v1.0 (see <code>LICENSE</code> in the paid pack).</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
