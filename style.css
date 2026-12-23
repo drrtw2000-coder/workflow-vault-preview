@@ -228,6 +228,47 @@ code {
   color: var(--accent-deep);
 }
 
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.cta-button {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  text-decoration: none;
+  color: var(--paper-raised);
+  background: var(--accent);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: 0.75rem 1.05rem;
+}
+
+.cta-button:hover {
+  color: var(--paper-raised);
+  background: var(--accent-deep);
+}
+
+.cta-button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.cta-note {
+  font-family: var(--sans);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  max-width: 27rem;
+}
+
 /* ---------- Specimen ledger ---------- */
 
 .ledger {
@@ -289,6 +330,10 @@ code {
 
 .ledger .ledger-warn dd {
   color: var(--accent-deep);
+}
+
+.ledger .ledger-live dd {
+  color: var(--moss);
 }
 
 .ledger-foot {

@@ -7,7 +7,7 @@ This repository hosts the static public preview page for **Workflow Vault: 12 n8
 
 ## Status
 
-- **Preview only.** Price is **$25 USD one-time**. No checkout URL exists yet — checkout link pending owner setup — and this page takes no payment.
+- **Live Polar checkout link.** Price is **$25 USD one-time** via `https://buy.polar.sh/polar_cl_afw6ItouIQ6AsVPd6JznJ77lMExwsmYxOFGum1QXEJ6` (visible buy link/button on the page, opens in a new tab). **Delivery is manual:** after checkout, reply to the Polar receipt or open an issue at `https://github.com/drrtw2000-coder/nonpagebench-store/issues` with your order ID and the owner emails the ZIP. Checkout runs on Polar; this preview page itself takes no payment and does not host the paid ZIP, and its sample JSON/ZIP contents are preview-only. Do not claim instant download.
 - **License:** Workflow Vault Commercial License v1.0 applies to the purchased pack (internal use and client projects allowed; no resale or redistribution). This preview page does not grant a license.
 - **Honest limits:** all n8n templates are structurally validated JSON, **not executed against a live n8n instance — test after import**. Make recipes are written instructions, **not importable `.blueprint` files**. No credentials, API keys or real webhook IDs are included.
 - **Paid pack boundary:** the paid ZIP is not included in this repository and is not downloadable from this preview page.
